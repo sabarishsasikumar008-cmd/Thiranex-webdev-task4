@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Live weather dashboard powered by Open-Meteo."><meta name="theme-color" content="#0a1120">
+<title>Atmos — Live Weather</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css"><script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="shell nav"><a class="brand" href="#"><span class="brand-mark">A</span> ATMOS<span class="dot">.</span></a><div class="nav-right"><span class="live"><i></i> LIVE WEATHER</span><button id="theme" class="icon-btn" aria-label="Switch to light mode" aria-pressed="false">☼</button></div></div></header>
+<main class="shell" id="main">
+<section class="intro"><div><p class="eyebrow">YOUR WEATHER, AT A GLANCE</p><h1>Read the sky.<br><span>Plan your day.</span></h1><p class="sub">Real-time conditions and a clear forecast, wherever the day takes you.</p></div><div class="updated"><small>LATEST UPDATE</small><strong id="updated">Waiting for data</strong></div></section>
+<section class="search panel"><form id="search-form"><label class="sr" for="city">Search city</label><span class="search-icon">⌕</span><input id="city" maxlength="80" placeholder="Search for a city..." autocomplete="off" required><button id="search-btn"><span class="btn-label">Search city</span><span class="spinner"></span></button></form><p id="hint">Try Chennai, Tokyo, London or New York.</p></section>
+<div id="error" class="error" role="status" aria-live="polite" hidden></div>
+<section id="weather" aria-busy="false">
+<article class="hero panel"><div class="hero-head"><div><p class="eyebrow">CURRENT WEATHER</p><h2 id="place">Chennai</h2><p id="region" class="muted">Tamil Nadu, India</p></div><div class="units"><button class="unit active" data-unit="celsius" aria-pressed="true">°C</button><button class="unit" data-unit="fahrenheit" aria-pressed="false">°F</button></div></div>
+<div class="current"><div class="weather-icon" id="weather-icon">☀️</div><div><div class="temp"><span id="temperature">--</span><sup>°</sup></div><h3 id="condition">Loading conditions...</h3><p id="feels" class="muted">Feels like --°</p></div></div>
+<div class="hero-foot"><span id="local-date">Local date</span><span id="daylight">Current conditions</span></div></article>
+<div class="metrics">
+<article class="metric panel"><span class="metric-icon">⌁</span><small>HUMIDITY</small><strong id="humidity">--<em>%</em></strong><p>Relative humidity</p></article>
+<article class="metric panel"><span class="metric-icon">↗</span><small>WIND SPEED</small><strong id="wind">--<em> km/h</em></strong><p id="wind-dir">Wind conditions</p></article>
+<article class="metric panel"><span class="metric-icon">◒</span><small>PRECIPITATION</small><strong id="rain">--<em> mm</em></strong><p>Current precipitation</p></article>
+<article class="metric panel"><span class="metric-icon">◉</span><small>FEELS LIKE</small><strong id="feels-metric">--<em>°</em></strong><p>Apparent temperature</p></article>
+</div>
+<section class="forecast panel"><div class="section-head"><div><p class="eyebrow">THE NEXT FEW DAYS</p><h2>7-day forecast<span>.</span></h2></div><small>DAILY OUTLOOK</small></div><div id="forecast" class="forecast-grid"><p class="muted">Forecast will appear here.</p></div></section>
+</section>
+<footer><span>ATMOS / WEATHER DASHBOARD</span><span>Weather data by <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a></span></footer>
+</main></body></html>
